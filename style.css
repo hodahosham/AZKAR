@@ -1,0 +1,72 @@
+:root {
+    --primary: #2E7D32;
+    --secondary: #A5D6A7;
+    --bg: #f0f4f3;
+    --card: #ffffff;
+    --text: #1b1b1b;
+}
+
+body.dark {
+    --primary: #66BB6A;
+    --secondary: #1e1e1e;
+    --bg: #121212;
+    --card: #1f1f1f;
+    --text: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background: var(--bg);
+    color: var(--text);
+    margin: 20px;
+    transition: 0.4s;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 3px 2px;
+}
+
+button:hover {
+    background: #1b5e20;
+    transform: scale(1.05);
+}
+
+.box, .date-box {
+    background: var(--card);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--primary);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Animation */
+.animate-box {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s forwards;
+    animation-delay: 0.2s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

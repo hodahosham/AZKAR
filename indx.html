@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامج الأذكار والصلوات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dark Mode Toggle -->
+    <button id="modeToggle">🌙 / ☀️</button>
+
+    <!-- التاريخ -->
+    <div class="date-box animate-box" id="dateBox"></div>
+
+    <!-- الأذكار -->
+    <div class="box animate-box">
+        <h2>الأذكار</h2>
+        <p id="azkarText"></p>
+        <button id="nextAzkar">التالي 🔁</button>
+        <button onclick="playAzkarSound()">🔊 صوت الذكر</button>
+        <button id="resetAzkar">إعادة الذكر</button>
+    </div>
+
+    <!-- التسبيح -->
+    <div class="box animate-box">
+        <h2>التسبيح</h2>
+        <p id="tasbeehCount">0</p>
+        <button id="tasbeehBtn">اضغط للتسبيح</button>
+        <button id="resetTasbeeh">إعادة من أول</button>
+    </div>
+
+    <!-- مواقيت الصلاة -->
+    <div class="box animate-box">
+        <h2>مواقيت الصلاة</h2>
+        <ul id="prayerTimes"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
